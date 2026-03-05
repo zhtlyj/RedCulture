@@ -290,9 +290,9 @@ a:hover { color: var(--color-gold-light); }
   font-weight: 600;
   color: var(--color-text);
 }
-.logo-text-wrap { display: flex; flex-direction: column; gap: 2px; }
-.logo-text { font-size: 1em; color: var(--color-red-light); }
-.logo-sub { font-size: 0.75em; font-weight: 500; color: var(--color-text-muted); }
+.logo-text-wrap { display: flex; flex-direction: column; gap: 4px; }
+.logo-text { font-size: 1.25em; font-weight: 600; color: var(--color-red-light); }
+.logo-sub { font-size: 0.95em; font-weight: 500; color: #fff; text-shadow: 0 0 12px rgba(255, 255, 255, 0.5); }
 .logo-icon {
   color: var(--color-red);
   font-size: 1.2em;
@@ -580,7 +580,7 @@ a:hover { color: var(--color-gold-light); }
   border-right: 1px solid var(--color-border);
 }
 .stats-value {
-  font-size: 2em;
+  font-size: 3em;
   font-weight: 700;
   background: linear-gradient(135deg, var(--color-red-light), var(--color-gold));
   -webkit-background-clip: text;
